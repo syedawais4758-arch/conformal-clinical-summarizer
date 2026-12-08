@@ -1,0 +1,10 @@
+{
+  "version": "v0001",
+  "base_model": "cross-encoder/nli-deberta-v3-xsmall",
+  "created_at": 1796751655.3719714,
+  "adapter_sha256": "6afe1788faad684b2fa41ea557d3d2719e4987bdac55671e5a5cc1b54f5e7072",
+  "metrics": {
+    "auroc": 1.0
+  },
+  "calibrated": true
+}

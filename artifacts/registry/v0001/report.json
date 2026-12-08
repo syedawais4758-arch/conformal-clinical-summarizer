@@ -1,0 +1,38 @@
+{
+  "base_model": "cross-encoder/nli-deberta-v3-xsmall",
+  "lora_rank": 16,
+  "trainable_params": 1340547,
+  "total_params": 72171654,
+  "train_pairs": 8289,
+  "epochs": 1,
+  "train_seconds": 1273.9,
+  "final_loss": 0.04823917777277529,
+  "before": {
+    "auroc": 0.9604483575837743,
+    "flag_rate_by_type": {
+      "allergy_swap": 1.0,
+      "dose_change": 1.0,
+      "fabricated_med": 1.0,
+      "frequency_change": 0.9838709677419355,
+      "lab_value": 1.0,
+      "laterality_swap": 1.0,
+      "negation_flip": 0.9827586206896551,
+      "supported": 0.6354166666666666
+    },
+    "n_claims": 1200
+  },
+  "after": {
+    "auroc": 1.0,
+    "flag_rate_by_type": {
+      "allergy_swap": 0.9791666666666666,
+      "dose_change": 1.0,
+      "fabricated_med": 1.0,
+      "frequency_change": 1.0,
+      "lab_value": 1.0,
+      "laterality_swap": 1.0,
+      "negation_flip": 1.0,
+      "supported": 0.0
+    },
+    "n_claims": 1200
+  }
+}
