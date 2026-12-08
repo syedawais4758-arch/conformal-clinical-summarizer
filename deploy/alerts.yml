@@ -1,0 +1,15 @@
+groups:
+  - name: ccsafety
+    rules:
+      - alert: ExchangeabilityViolated
+        expr: ccs_drift_alarm == 1
+        for: 1m
+        labels: {severity: page}
+        annotations:
+          summary: "Conformal test martingale crossed 1/delta - calibration no longer valid, recalibrate"
+      - alert: FlagRateSpike
+        expr: rate(ccs_claims_flagged_total[15m]) / rate(ccs_claims_scored_total[15m]) > 0.4
+        for: 15m
+        labels: {severity: warn}
+        annotations:
+          summary: "More than 40% of claims filtered - summarizer regression or input shift"
